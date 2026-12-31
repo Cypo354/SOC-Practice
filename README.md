@@ -1,1 +1,1 @@
-Hello
+Repositori hasil latihan SOC
